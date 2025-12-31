@@ -1,0 +1,7 @@
+{
+  "description": "SalesFlow Commander v15.3 - Vanguard Integration: Real-life B2B orchestration with Live Webhook Egress, Fingerprint Auth, and Sovereign Vault Sync.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "name": "SalesFlow Vanguard Sovereign"
+}
